@@ -1,0 +1,17 @@
+seo-app/
+├── apps/
+│   ├── web/                 # Next.js frontend
+│   ├── api/                 # FastAPI backend
+│   └── worker/              # Background workers
+├── packages/
+│   ├── shared/
+│   ├── ui/
+│   └── database/
+├── infrastructure/
+│   ├── docker/
+│   └── nginx/
+├── .github/workflows/
+├── docker-compose.yml
+├── .env.example
+├── README.md
+└── .gitignore
